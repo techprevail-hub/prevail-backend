@@ -41,6 +41,7 @@ import coachProfileRoutes from "./routes/role-coach/profile.routes.js";
 import allCoachDirectoryRoutes from "./routes/allCoachDirectory.routes.js";
 import seekerBookingRoutes from "./routes/role-seeker/booking.routes.js";
 import dashboardRoutes from "./routes/role-coach/dashboard.routes.js";
+import seekerReviewsRoutes from "./routes/role-seeker/reviews.routes.js";
 
 import supabase from "./services/supabaseClient.js";
 
@@ -183,6 +184,7 @@ app.use("/api/role-coach/profile", coachProfileRoutes);
 app.use("/api/coaches", allCoachDirectoryRoutes);
 app.use("/api/role-seeker/bookings", seekerBookingRoutes);
 app.use("/api/role-coach/dashboard",dashboardRoutes);
+app.use("/api/role-seeker/reviews", seekerReviewsRoutes);
 // ✅ 404 Handler
 app.use((req, res) => {
   res.status(404).json({
